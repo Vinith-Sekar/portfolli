@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinith | AI Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    .navbar {
+      position: sticky; top: 0;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 40px;
+      background: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid #1e293b;
+    }
+    .logo { font-size: 24px; font-weight: bold; color: #60a5fa; }
+    .nav-links { display: flex; list-style: none; gap: 20px; }
+    .nav-links a { color: #e2e8f0; text-decoration: none; }
+    .hero {
+      min-height: 90vh;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; padding: 40px;
+      background: linear-gradient(135deg, #0b1120, #1e293b);
+    }
+    .hero h1 { font-size: 52px; margin-bottom: 10px; }
+    .hero span { color: #60a5fa; }
+    .hero p { font-size: 20px; color: #94a3b8; max-width: 700px; }
+    .btn {
+      margin-top: 25px; padding: 12px 24px;
+      background: #2563eb; color: white;
+      border: none; border-radius: 10px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    section { padding: 80px 40px; max-width: 1100px; margin: auto; }
+    h2 { font-size: 36px; margin-bottom: 20px; color: #60a5fa; }
+    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    .card h3 { margin-bottom: 10px; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #1e293b;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Vinith AI Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero">
+    <h1>Hello, I'm <span>Vinith</span></h1>
+    <p>Python, AI, and Web Development Intern building intelligent real-world applications, dashboards.</p>
+    <a href="#projects" class="btn">View My Projects</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science Engineering student passionate about Artificial Intelligence, Python development, and modern web applications. I love building practical systems like face recognition, analytics dashboards</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Python</h3><p>Automation, scripting.</p></div>
+      <div class="card"><h3>AI / ML</h3><p>OpenCV, prediction models, smart systems.</p></div>
+      <div class="card"><h3>Web Development</h3><p>HTML, CSS, JavaScript, responsive UI.</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Face Attendance System</h3>
+        <p>AI-powered smart attendance system using face recognition and Python.</p>
+      </div>
+      <div class="card">
+        <h3>Expense Tracker</h3>
+        <p>Clean dashboard to monitor expenses and financial trends.</p>
+      </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: vinith@example.com</p>
+    <p>GitHub: github.com/yourprofile</p>
+    <p>LinkedIn: linkedin.com/in/yourprofile</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Vinith | Professional AI Developer Portfolio</p>
+  </footer>
+</body>
+</html>
